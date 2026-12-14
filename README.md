@@ -1,14 +1,19 @@
 <div align="center">
 
-  <!-- Animated Wave Hero Banner -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:38BDF8&height=210&section=header&text=AK%20NIBIR&fontSize=52&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Architecture-Focused%20Software%20%26%20AI%2FML%20Engineer&descAlignY=57&descSize=18" alt="AK Nibir Header Banner" />
-
-  <!-- Animated Terminal Typing SVG -->
+  <!-- Reliable Animated Hero Title & Role Banner -->
   <a href="https://github.com/aknibircse">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=840&height=85&lines=%3E+Distributed+Systems+%7C+TypeScript+%26+Python+Microservices;%3E+24%2F7+LangGraph+%26+MCP+(JSON-RPC)+Agentic+Workflows;%3E+SOC+2+%26+GDPR-Aligned+PII+Guardrails+%7C+Applied+Industry+R%26D" alt="Animated Terminal Typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=820&height=55&lines=Hi%2C+I'm+AK+NIBIR+%F0%9F%91%8B;AI%2FML+%26+Full-Stack+Systems+Architect" alt="AK Nibir Hero Title" />
+  </a>
+  <br />
+  <a href="https://github.com/aknibircse">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=94A3B8&center=true&vCenter=true&width=820&height=40&lines=End-to-End+SaaS+Architecture+%7C+Cloud+%26+DevOps+Orchestration;RAG+Pipelines+%7C+NLP+%26+Book+OCR+%7C+STT%2FTTS+Voice+AI+Agents;Quality-First+Engineering+%7C+LangGraph+%26+MCP+Agentic+Workflows" alt="Role & Stack Subtitle" />
   </a>
 
-  <!-- Interactive Badges & Live Counters -->
+  <p align="center">
+    <strong>Designing, Architecting, Securing &amp; Scaling Complex Software Systems with a Quality-First Mindset</strong>
+  </p>
+
+  <!-- Fast, Reliable Shields.io Badges -->
   <p align="center">
     <a href="https://aknibir.dev">
       <img src="https://img.shields.io/badge/Portfolio-aknibir.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
@@ -19,16 +24,17 @@
     <a href="mailto:aknibir.dls@gmail.com">
       <img src="https://img.shields.io/badge/Email-aknibir.dls%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://github.com/aknibircse?tab=packages">
-      <img src="https://img.shields.io/badge/GHCR-Containers-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED" alt="GHCR Packages" />
+    <a href="https://github.com/aknibircse?tab=repositories">
+      <img src="https://img.shields.io/badge/Repos-270%2B-1E293B?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=aknibircse&label=Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+    <a href="https://github.com/aknibircse?tab=packages">
+      <img src="https://img.shields.io/badge/GHCR-Packages-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED" alt="GHCR Packages" />
+    </a>
   </p>
 
 </div>
 
-<!-- Animated Cyan Line Divider -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:38BDF8,100:0F172A&height=3" />
+---
 
 ### 🧭 Engineering Persona & Architectural Philosophy
 
@@ -36,39 +42,36 @@
   <tr>
     <td width="63%" valign="top">
       <p>
-        I am an <strong>architecture-focused Software &amp; AI/ML Engineer</strong> with <strong>3+ years of real-world production experience</strong> combining distributed systems engineering and applied industry R&amp;D. My journey progressed from building full-stack <strong>MERN</strong> applications into architecting scalable <strong>TypeScript &amp; Python</strong> microservices, event-driven messaging backbones, cloud DevOps pipelines, and production <strong>AI/ML architectures</strong> across <strong>RAG, OCR, and MCP-backed agentic workflows</strong>.
+        I am an <strong>AI/ML &amp; Full-Stack Engineer</strong> with deep hands-on experience across <strong>Software Architecture, Cloud Infrastructure, DevOps, and Applied NLP</strong>. My journey grew organically from <strong>Software Quality Engineering</strong> into <strong>Full-Stack &amp; AI/ML Development</strong>, and now into designing end-to-end production SaaS architectures—bringing a <strong>quality-first mindset</strong> to every system decision.
       </p>
       <ul>
-        <li>🏗️ <strong>Systems-First Architecture:</strong> Decoupled microservices backed by <code>RabbitMQ</code>, <code>LavinMQ</code>, <code>Redis</code>, and real-time <code>WebSocket/WebRTC</code> channels.</li>
-        <li>🤖 <strong>Guardrailed Agent Harnesses:</strong> Stateful <code>LangGraph</code> &amp; <code>MCP (JSON-RPC)</code> agents with multi-model routing (<code>GPT</code>, <code>Claude</code>, <code>Gemma</code>, <code>Ollama</code>) and pre-inference <strong>PII masking</strong>.</li>
-        <li>🔬 <strong>Applied R&amp;D &amp; Benchmarking:</strong> Measuring RAG and Latin/Portuguese OCR models on <code>Accuracy</code>, <code>F1-Score</code>, and <code>Sensitivity/Recall</code> alongside <code>LangSmith</code> tracing.</li>
-        <li>⚡ <strong>Agentic Dev Velocity:</strong> High-throughput engineering using <code>Claude Code</code>, <code>Cursor (IDE &amp; CLI)</code>, <code>GitHub Copilot</code>, <code>Orca</code>, <code>Warp Dev</code>, and <code>Codex</code>.</li>
+        <li>🏗️ <strong>End-to-End Systems Architecture:</strong> Designing scalable SaaS platforms, microservices, message brokers (<code>RabbitMQ</code>, <code>LavinMQ</code>, <code>Redis</code>), and real-time <code>WebRTC / WebSocket</code> backends.</li>
+        <li>🧠 <strong>Applied AI, NLP &amp; Voice Systems:</strong> Building <code>RAG</code> pipelines, book/document <code>OCR</code>, Bengali &amp; Sanskrit NLP tools, <code>STT/TTS</code> voice customer service models, and <code>LangGraph / MCP</code> agentic workflows.</li>
+        <li>☁️ <strong>Cloud &amp; DevOps Orchestration:</strong> Managing production infrastructure across <code>AWS</code>, <code>GCP</code>, <code>Azure</code>, <code>Docker Swarm</code>, <code>Nginx/Traefik</code>, and automated <code>GitHub Actions</code> CI/CD pipelines.</li>
+        <li>🛡️ <strong>QAOps &amp; Model Evaluation:</strong> Combining <code>LangSmith</code> tracing, NLP model diagnostics, <code>JMeter / BlazeMeter</code> load benchmarking, and <code>Selenium / Newman</code> regression suites.</li>
       </ul>
     </td>
     <td width="37%" align="center" valign="middle">
-      <!-- Animated Coding / Systems Visual -->
-      <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Animated Systems Coding" />
+      <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Systems Engineering Animation" />
       <br />
-      <sub><em>Systems Architecture · Agentic R&amp;D · Production Scale</em></sub>
+      <sub><em>Software Architecture · Applied AI/ML · Cloud &amp; QAOps</em></sub>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🏛️ Production AI & Distributed Systems Blueprint
-
-> Interactive system topology illustrating how user traffic flows through governance guardrails, MCP agent harnesses, model routers, and async event brokers:
+### 🏛️ End-to-End Platform & AI Architecture Blueprint
 
 ```mermaid
 flowchart LR
-    A["Client & Real-Time UI<br/>(Next.js · React · WebRTC)"] --> B["AI Governance & Edge<br/>(PII Masking · RBAC · Traefik)"]
-    B --> C["Agent Execution Harness<br/>(LangGraph · MCP / JSON-RPC)"]
-    C --> D["Multi-Model Router<br/>(GPT · Claude · Gemma · Ollama)"]
-    C --> E["Knowledge & Vision<br/>(RAG · Vector DBs · OCR)"]
-    C --> F["Async Event Backbone<br/>(RabbitMQ · LavinMQ · Redis)"]
-    F --> G["Core Microservices<br/>(FastAPI · Django · Node.js)"]
-    C -.-> H["Tracing & Benchmarks<br/>(LangSmith · F1/Recall · JMeter)"]
+    A["Client & Real-Time UI<br/>(Next.js · React · WebRTC · WebSocket)"] --> B["Edge, Auth & Governance<br/>(Nginx · Traefik · SSL · PII Masking)"]
+    B --> C["Core Services & APIs<br/>(FastAPI · Django · Node.js · Express)"]
+    C --> D["AI & NLP Engine<br/>(RAG · LangGraph · MCP · OCR · STT/TTS)"]
+    D --> E["Foundation Models & Platforms<br/>(GPT · Claude · Gemma · Hugging Face · Vertex AI)"]
+    C --> F["Async Messaging & State<br/>(RabbitMQ · LavinMQ · Redis · Vector DBs)"]
+    C --> G["Persistent Storage<br/>(PostgreSQL · MySQL · MongoDB · AWS S3)"]
+    D -.-> H["Observability & QAOps<br/>(LangSmith · JMeter · Selenium · Newman)"]
 
     style B fill:#1e293b,stroke:#f59e0b,color:#f8fafc
     style C fill:#0f172a,stroke:#38bdf8,color:#f8fafc
